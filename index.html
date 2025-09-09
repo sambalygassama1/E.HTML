@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <div class="title">products list</div>
+    </div>
+
+
+    <script>
+        //get dates products.json//
+        let products = null;
+        fetch('products.json')
+        .then(Response => Response.json())
+        .then(data => {
+            products = data;
+            console.log(products);
+        })
+    </script>
+</body>
+</html>
